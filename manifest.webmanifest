@@ -1,0 +1,19 @@
+{
+  "name": "AI Coding IDE",
+  "short_name": "AI Coding IDE",
+  "description": "IDE Android com compilador APK nativo on-device e IA autônoma.",
+  "lang": "pt-BR",
+  "start_url": "/AI-Coding-IDE/",
+  "scope": "/AI-Coding-IDE/",
+  "display": "standalone",
+  "background_color": "#090a0f",
+  "theme_color": "#090a0f",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

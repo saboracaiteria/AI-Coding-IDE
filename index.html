@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+  <meta charset="UTF-8">
   <!-- Google Search Console Verification -->
   <meta name="google-site-verification" content="google706611fa57c9d784" />
-  <meta name="google-site-verification" content="google706611fa57c9d784.html" />
 
   <!-- Canonical & OpenGraph SEO -->
   <link rel="canonical" href="https://saboracaiteria.github.io/AI-Coding-IDE/">
@@ -14,12 +14,20 @@
   <meta property="og:url" content="https://saboracaiteria.github.io/AI-Coding-IDE/">
   <meta property="og:site_name" content="AI Coding IDE">
   <meta property="og:image" content="https://saboracaiteria.github.io/AI-Coding-IDE/comparison.jpg">
+  <meta property="og:image:width" content="1376">
+  <meta property="og:image:height" content="768">
+  <meta property="og:image:alt" content="Comparativo da AI Coding IDE no Android com editores mobile e Android Studio">
 
   <!-- Twitter Cards -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="AI Coding IDE v3.0.58 DELUX — Compilador Nativo & IA no Celular">
   <meta name="twitter:description" content="A primeira IDE móvel com Inteligência Artificial autônoma, motor de jogos Roblox/LÖVE2D/Godot, motor JEV Sistema 1 e compilação nativa on-device.">
   <meta name="twitter:image" content="https://saboracaiteria.github.io/AI-Coding-IDE/comparison.jpg">
+  <meta name="twitter:image:alt" content="Comparativo da AI Coding IDE no Android com editores mobile e Android Studio">
+
+  <!-- Ícones e PWA -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
 
   <!-- Schema.org JSON-LD para Google Search Console & Rich Snippets -->
   <script type="application/ld+json">
@@ -31,19 +39,21 @@
     "operatingSystem": "Android 8.0+",
     "applicationCategory": "DeveloperApplication",
     "softwareVersion": "v3.0.58 DELUX",
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "ratingCount": "1280"
-    },
     "offers": {
       "@type": "Offer",
       "price": "0",
       "priceCurrency": "BRL"
     },
-    "description": "Desenvolva, compile em 12 segundos e instale aplicativos Android reais diretamente no celular. Sem computador, com motores de jogos Roblox e LÖVE2D, e IA autônoma integrada.",
+    "description": "Desenvolva, compile em 12 segundos e instale aplicativos Android reais diretamente no celular. Sem computador, com motores de jogos Roblox, LÖVE2D e Godot Mobile, e IA autônoma integrada.",
     "url": "https://saboracaiteria.github.io/AI-Coding-IDE/",
-    "downloadUrl": "https://github.com/saboracaiteria/AI-Coding-IDE/releases/download/v3.0.58-delux/AI-Coding-IDE-v3.0.58-delux-arm64.apk"
+    "downloadUrl": "https://github.com/saboracaiteria/AI-Coding-IDE/releases/download/v3.0.58-delux/AI-Coding-IDE-v3.0.58-delux-arm64.apk",
+    "screenshot": "https://saboracaiteria.github.io/AI-Coding-IDE/assets/home_screenshot.jpg",
+    "author": {
+      "@type": "Person",
+      "name": "nildoxzbr",
+      "url": "https://github.com/saboracaiteria"
+    },
+    "sameAs": ["https://github.com/saboracaiteria/AI-Coding-IDE"]
   }
   </script>
 
@@ -80,11 +90,12 @@
   }
   </script>
 
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#090a0f">
-  <meta name="description" content="Desenvolva, compile em 12s e instale APKs reais no Android sem precisar de PC ou nuvem. Supera Termux, Acode e Android Studio com IA nildoxzbr gratuita e motor JEV.">
-  <title>AI Coding IDE v2.3.2 — Compilador Nativo & IA Autônoma no Celular</title>
+  <meta name="description" content="IDE Android com compilador APK nativo on-device: compile e instale apps em ~12s, IA autônoma gratuita, terminal Linux e motores de jogos. Sem PC ou nuvem.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="nildoxzbr">
+  <title>AI Coding IDE — IDE Android com Compilador APK e IA Autônoma</title>
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1030,7 +1041,7 @@
           <span>GitHub</span>
         </a>
         <a href="https://github.com/saboracaiteria/AI-Coding-IDE/releases/download/v3.0.58-delux/AI-Coding-IDE-v3.0.58-delux-arm64.apk" class="btn btn-primary">
-          <span data-i18n="nav_download">Baixar APK v2.3.2</span>
+          <span data-i18n="nav_download">Baixar APK v3.0.58</span>
         </a>
       </div>
     </div>
@@ -1076,7 +1087,7 @@
 
     <!-- Mockup Showcase -->
     <div class="mockup-container">
-      <img src="assets/home_screenshot.jpg" alt="AI Coding IDE em Ação no Smartphone Android" class="mockup-image" data-i18n-alt="mockup_alt">
+      <img src="assets/home_screenshot.jpg" alt="AI Coding IDE em Ação no Smartphone Android" class="mockup-image" data-i18n-alt="mockup_alt" width="1024" height="764" loading="eager" fetchpriority="high" decoding="async">
     </div>
   </section>
 
@@ -1181,7 +1192,7 @@
             <th data-i18n="th_mob">Editores Mobile (Acode / Spck)</th>
             <th data-i18n="th_ter">Termux (CLI Pura)</th>
             <th data-i18n="th_pc">Android Studio (PC)</th>
-            <th class="highlight-header" data-i18n="th_aic">⚡ AI Coding IDE v2.3.2</th>
+            <th class="highlight-header" data-i18n="th_aic">⚡ AI Coding IDE v3.0.58</th>
           </tr>
         </thead>
         <tbody>
@@ -1352,9 +1363,9 @@ RunService.RenderStepped:Connect(<span class="luau-kw">function</span>() <span c
   <script>
     const I18N = {
       pt: {
-        page_title: "AI Coding IDE v2.3.2 — Compilador Nativo & IA Autônoma no Celular",
-        meta_desc: "Desenvolva, compile em 12s e instale APKs reais no Android sem precisar de PC ou nuvem. Supera Termux, Acode e Android Studio com IA nildoxzbr gratuita e motor JEV.",
-        nav_download: "Baixar APK v2.3.2",
+        page_title: "AI Coding IDE — IDE Android com Compilador APK e IA Autônoma",
+        meta_desc: "IDE Android com compilador APK nativo on-device: compile e instale apps em ~12s, IA autônoma gratuita, terminal Linux e motores de jogos. Sem PC ou nuvem.",
+        nav_download: "Baixar APK v3.0.58",
         hero_tag: "<span></span> NOVO LANÇAMENTO OFICIAL • v3.0.58 DELUX",
         hero_title: "Desenvolva, Compile e Instale Apps Reais no seu Celular",
         hero_subtitle: "A primeira estação móvel de engenharia completa: compilação nativa em ~12s, IA inclusa nildoxzbr com reset em 5s e agente autônomo JEV. Diga adeus ao computador.",
@@ -1392,7 +1403,7 @@ RunService.RenderStepped:Connect(<span class="luau-kw">function</span>() <span c
         th_mob: "Editores Mobile (Acode / Spck)",
         th_ter: "Termux (CLI Pura)",
         th_pc: "Android Studio (PC)",
-        th_aic: "⚡ AI Coding IDE v2.3.2",
+        th_aic: "⚡ AI Coding IDE v3.0.58",
         r1_title: "Compilação Real de APKs",
         r1_mob: "❌ Não compila",
         r1_ter: "⚠️ Difícil / Instável",
@@ -1459,9 +1470,9 @@ RunService.RenderStepped:Connect(<span class="luau-kw">function</span>() <span c
         footer_license: "Distribuído sob Licença MIT"
       },
       en: {
-        page_title: "AI Coding IDE v2.3.2 — Native Compiler & Autonomous AI on Mobile",
-        meta_desc: "Build, compile in 12s, and install real APKs on Android without PC or cloud. Outperforms Termux, Acode, and Android Studio with free nildoxzbr models and JEV engine.",
-        nav_download: "Download APK v2.3.2",
+        page_title: "AI Coding IDE — Android IDE with Native APK Compiler & AI Agent",
+        meta_desc: "Android IDE with on-device native APK compiler: build and install real apps in ~12s, free autonomous AI agent, Linux terminal and game engines. No PC needed.",
+        nav_download: "Download APK v3.0.58",
         hero_tag: "<span></span> NEW OFFICIAL RELEASE • v3.0.58 DELUX",
         hero_title: "Build, Compile & Install Real Apps on Your Phone",
         hero_subtitle: "The premier full-stack mobile engineering station: native APK compilation in ~12s, bundled free nildoxzbr AI with 5s airplane reset, and autonomous JEV agent. Say goodbye to your PC.",
@@ -1499,7 +1510,7 @@ RunService.RenderStepped:Connect(<span class="luau-kw">function</span>() <span c
         th_mob: "Mobile Editors (Acode / Spck)",
         th_ter: "Termux (Raw CLI)",
         th_pc: "Android Studio (PC)",
-        th_aic: "⚡ AI Coding IDE v2.3.2",
+        th_aic: "⚡ AI Coding IDE v3.0.58",
         r1_title: "Real APK Compilation",
         r1_mob: "❌ No Build",
         r1_ter: "⚠️ Difficult / Unstable",
