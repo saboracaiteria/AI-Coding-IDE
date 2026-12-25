@@ -1,17 +1,47 @@
 {
+  "fileFormatVersion": "2.0.0",
   "repo": {
-    "name": "CODEX-IDE F-Droid",
-    "description": "Repositório oficial do CODEX-IDE para Neo Store",
-    "address": "https://saboracaiteria.github.io/AI-Coding-IDE/fdroid/repo"
+    "name": {
+      "en": "CODEX-IDE F-Droid Repository"
+    },
+    "description": {
+      "en": "Official repository for CODEX-IDE Android app."
+    },
+    "address": "https://saboracaiteria.github.io/AI-Coding-IDE/fdroid/repo",
+    "timestamp": 1735150000000
   },
   "packages": {
     "com.aicoding.ide": {
       "metadata": {
-        "name": "CODEX-IDE",
-        "summary": "Ambiente de Desenvolvimento Mobile com IA",
-        "description": "IDE Android avançada com suporte a múltiplos projetos."
+        "name": {
+          "en": "CODEX-IDE"
+        },
+        "summary": {
+          "en": "AI-powered Mobile IDE for Android"
+        },
+        "description": {
+          "en": "CODEX-IDE is an advanced on-device AI coding assistant and IDE for Android."
+        }
       },
-      "versions": {}
+      "versions": {
+        "3080": {
+          "added": 1735150000000,
+          "file": {
+            "name": "AI-Coding-IDE-v3.0.80-delux-arm64.apk",
+            "size": 226748801,
+            "sha256": "8984f30939ff3646b98332dfcf17f8b01aa34a2deba5f3f92a92a68f14f09c52",
+            "url": "https://github.com/saboracaiteria/AI-Coding-IDE/releases/download/v3.0.80-delux/AI-Coding-IDE-v3.0.80-delux-arm64.apk"
+          },
+          "manifest": {
+            "versionCode": 3080,
+            "versionName": "3.0.80-delux",
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 34
+            }
+          }
+        }
+      }
     }
   }
 }
