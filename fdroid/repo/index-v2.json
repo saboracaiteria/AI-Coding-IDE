@@ -1,0 +1,17 @@
+{
+  "repo": {
+    "name": "CODEX-IDE F-Droid",
+    "description": "Repositório oficial do CODEX-IDE para Neo Store",
+    "address": "https://saboracaiteria.github.io/AI-Coding-IDE/fdroid/repo"
+  },
+  "packages": {
+    "com.aicoding.ide": {
+      "metadata": {
+        "name": "CODEX-IDE",
+        "summary": "Ambiente de Desenvolvimento Mobile com IA",
+        "description": "IDE Android avançada com suporte a múltiplos projetos."
+      },
+      "versions": {}
+    }
+  }
+}
